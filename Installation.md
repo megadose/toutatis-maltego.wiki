@@ -11,4 +11,4 @@
 ![](https://raw.githubusercontent.com/megadose/toutatis-maltego/master/installation-image/transform/step1.png)
 ![](https://raw.githubusercontent.com/megadose/toutatis-maltego/master/installation-image/transform/step2.png)
 # Congratulations, you've managed to install everything. Enjoy !
-![](../../demo.gif)
+![](https://raw.githubusercontent.com/megadose/toutatis-maltego/master/demo.gif)
